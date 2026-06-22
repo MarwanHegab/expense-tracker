@@ -1,0 +1,17 @@
+# Build output
+bin/
+build/
+jdoc/
+coverage_report/
+
+# Coverage / logs
+jacoco.exec
+*.log
+usage-scenario-log.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+.Rhistory
+*.class
